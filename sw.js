@@ -1,5 +1,5 @@
 // sw.js - Service Worker para AjedrezLab (PWA)
-const CACHE_NAME = 'ajedrezlab-v1';
+const CACHE_NAME = 'ajedrezlab-v2';
 
 const CORE_ASSETS = [
   './',
